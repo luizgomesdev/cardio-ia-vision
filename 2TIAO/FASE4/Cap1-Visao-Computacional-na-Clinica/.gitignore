@@ -1,0 +1,39 @@
+# Dados (baixar via download.py, não commitar)
+data/chest_xray/
+data/*.zip
+data/*.tar.gz
+
+# Modelos treinados (pesados)
+models/
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Outputs de execução
+runs/
+logs/
+wandb/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.local
+NOTES.local.md
+*.local.md
